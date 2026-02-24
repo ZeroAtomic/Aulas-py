@@ -14,3 +14,15 @@ if x == p:
 else:
     print("voce errou")
 
+
+# exercício 1
+
+print("digite um numero que a soma dela mais o dobro da 36")
+
+x = int(input("digite"))
+
+
+if  36 == x * 2 + x:
+    print("Vc acertou!!!")
+else:
+    print("vc errou")
