@@ -12,6 +12,5 @@ x = x - 9
 if x == p:
     print(f"vc digitou o numero certo {p}" )
 else:
-    print("burro")
+    print("voce errou")
 
-    print(x,p, f)
